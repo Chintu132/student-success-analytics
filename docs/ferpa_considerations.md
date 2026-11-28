@@ -35,7 +35,7 @@ Only FERPA-designated directory information (name, enrollment status, degree) ma
 
 ## Applicable Regulations
 
-- **FERPA** (20 U.S.C. § 1232g) — Student education record privacy
-- **HIPAA** — If health center data is integrated (not in scope here)
-- **USG BOR Policy 10.1** — University System of Georgia data governance
-- **SACSCOC Standard 10.5** — Accreditation requirements for institutional research
+- **FERPA** (20 U.S.C. § 1232g): Student education record privacy
+- **HIPAA**: If health center data is integrated (not in scope here)
+- **USG BOR Policy 10.1**: University System of Georgia data governance
+- **SACSCOC Standard 10.5**: Accreditation requirements for institutional research
