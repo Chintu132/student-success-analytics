@@ -1,4 +1,4 @@
-# Methodology — How Metrics Are Calculated
+# Methodology: How Metrics Are Calculated
 
 ## 1. Retention Rate
 
@@ -31,9 +31,9 @@ DFW Rate = (D grades + F grades + Withdrawals) / Total Enrolled × 100
 **Definition:** A composite score (0–100) measuring a student's LMS/VLE activity level relative to their peers in the same course.
 
 **Components:**
-- Click volume percentile (40% weight) — total VLE interactions ranked within course
-- Activity consistency (40% weight) — percentage of available weeks with at least one interaction
-- Site diversity percentile (20% weight) — breadth of VLE resources accessed
+- Click volume percentile (40% weight): total VLE interactions ranked within course
+- Activity consistency (40% weight): percentage of available weeks with at least one interaction
+- Site diversity percentile (20% weight): breadth of VLE resources accessed
 
 **Risk thresholds:**
 - Below 40 = AT-RISK (recommend intervention)
